@@ -3,7 +3,8 @@ h1{
 }
 
 body{
-    background-color: rgb(177, 178, 184);
+    background-color: rgb(113, 51, 59);
+    margin: 0;
 }
 
 .card{
@@ -60,4 +61,23 @@ img{
     border-radius: 50%;
     border-color: rgb(0, 0, 0);
     
+}
+
+.navbar {
+    border :  2px solid rgb(255,200,49);
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(255, 200, 49);
+}
+.navbar a {
+    padding: 20px;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin: 0;
+}
+
+.navbar a:hover {
+    background-color: rgb(250, 112, 112);
+    border-radius: 5px;
 }
