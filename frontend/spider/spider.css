@@ -1,0 +1,13 @@
+/* Loaded inside a shadow root: these rules and the page's index.css never affect each other. */
+.swing{position:fixed;top:0;right:48px;width:220px;transform-origin:50% 0;z-index:9999;pointer-events:none}
+.thread{width:2px;margin:0 auto;background:#111;box-shadow:0 0 2px #fff}
+svg{display:block;width:100%;margin-top:-4px;overflow:visible;filter:drop-shadow(0 0 3px #fff) drop-shadow(0 6px 6px #0006)}
+.body-hit{pointer-events:auto;cursor:pointer;outline:none}
+.body-hit:focus-visible{filter:drop-shadow(0 0 8px #ffc831)}
+.bubble{position:absolute;left:50%;transform:translateX(-50%);margin-top:8px;width:max-content;max-width:200px;padding:8px 12px;background:#fff;border:2px solid #111;border-radius:16px;font:14px Verdana,sans-serif;color:#111;text-align:center;opacity:0;transition:opacity .25s}
+.bubble.on{opacity:1}
+details{position:fixed;right:12px;bottom:12px;z-index:10000;background:#fff;border:2px solid #111;border-radius:14px;padding:8px 12px;font:13px Verdana,sans-serif;color:#111;width:200px}
+summary{cursor:pointer}
+input,select,button{font:inherit;width:100%;box-sizing:border-box;margin-top:8px;padding:5px;border-radius:8px;border:1px solid #555}
+button{background:#ffc831;cursor:pointer}
+@media (max-width:700px){.swing{right:0;width:130px}}
