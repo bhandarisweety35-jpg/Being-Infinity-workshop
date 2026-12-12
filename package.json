@@ -1,0 +1,24 @@
+{
+  "name": "being-infinity-workshop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bhandarisweety35-jpg/Being-Infinity-workshop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bhandarisweety35-jpg/Being-Infinity-workshop/issues"
+  },
+  "homepage": "https://github.com/bhandarisweety35-jpg/Being-Infinity-workshop#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
