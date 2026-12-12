@@ -2,6 +2,60 @@ h1{
     color: maroon;
 }
 
+body{
+    background-color: rgb(177, 178, 184);
+}
+
+.card{
+    border-style: solid;
+    border-width: 2px;
+    border-color: black;
+    border-radius: 20px;
+    width: 250px;
+    height: 430px;
+    text-align: center;
+    margin-top: 120px;
+    margin-left:auto;
+    margin-right:auto;
+    background-color: rgb(255, 255, 255);
+}
+
+h3{
+    color: black;
+    font-style: oblique;
+    font-size: x-large;
+    
+
+}
+
 p{
-    color: blue;
+    color: maroon;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+button{
+    background-color: rgb(37, 175, 222);
+    color: rgb(0, 0, 0);
+    border: 2px solid rgb(45, 167, 215);
+    border-radius: 10px;
+    width: 170px;
+    height: 30px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+
+button:hover{
+    background-color: rgb(223, 205, 39);
+    color: rgb(0, 0, 0);
+    border: 2px solid rgb(219, 222, 37);
+    border-radius: 10px;
+    width: 170px;
+    height: 30px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
 }
