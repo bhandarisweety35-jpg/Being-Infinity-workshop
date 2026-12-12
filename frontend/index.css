@@ -29,7 +29,7 @@ h3{
 }
 
 p{
-    color: maroon;
+    color: rgb(0, 0, 0);
     font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 
 }
@@ -38,8 +38,8 @@ button{
     background-color: rgb(37, 175, 222);
     color: rgb(0, 0, 0);
     border: 2px solid rgb(45, 167, 215);
-    border-radius: 10px;
-    width: 170px;
+    border-radius: 20px;
+    width: 190px;
     height: 30px;
     font-family:Verdana, Geneva, Tahoma, sans-serif
 }
@@ -48,8 +48,8 @@ button:hover{
     background-color: rgb(223, 205, 39);
     color: rgb(0, 0, 0);
     border: 2px solid rgb(219, 222, 37);
-    border-radius: 10px;
-    width: 170px;
+    border-radius: 20px;
+    width: 185px;
     height: 30px;
     font-family:Verdana, Geneva, Tahoma, sans-serif
 }
@@ -58,4 +58,6 @@ img{
     width: 200px;
     height: 200px;
     border-radius: 50%;
+    border-color: rgb(0, 0, 0);
+    
 }
