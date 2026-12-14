@@ -61,6 +61,46 @@ app.post("/api/users", function(req, res) {
 
 })
 
+  
+app.patch("/api/users/:id", function(req, res) {
+  var id = Number(req.params.id);
+  var index = findIndex(id);
+
+  if (index === -1) {
+    return res.status(404).json({message: "User not found"});
+  }
+
+  var updatedUser = users[index];
+
+  if (req.body.name) {
+    updatedUser.name = req.body.name;
+  }
+
+  if (req.body.gender) {
+    updatedUser.gender = req.body.gender;
+  }
+
+  if (req.body.image) {
+    updatedUser.image = req.body.image;
+  }
+
+  return res.status(200).json({
+    message: "User updated successfully",
+    "Updated User": users[index]
+  });
+});
+
+app.delete("/api/users/:id", function(req, res) {
+  var id = Number(req.params.id);
+  var index = findIndex(id);
+
+  if (index === -1) {
+    return res.status(404).json({message: "User not found"});
+  }
+
+  users.splice(index, 1);
+  return res.status(200).json({message: "User deleted successfully"});
+});
 
 app.listen(port, function() {
   console.log("Server is running on port: http://localhost:" +port);
